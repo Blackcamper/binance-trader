@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-01",
+ "written_utc": "2026-12-01T13:23Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af nyhederne giver en ny, selvstændig positiv katalysator for en aktie i universet, som ikke allerede er prissat: AVGO's kursstigning op til regnskabet 9. december er ifølge kilderne stemning snarere end ny information, og NVDA, MU, ASML og SAP har enten kun markedsbevægelser eller negative/neutrale nyheder.",
+ "headlines_read": 10,
+ "note": "Makro-agenten fandt intet.",
+ "headlines": [
+  {
+   "headline": "Why Broadcom Stock Popped Today",
+   "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia Stock (NVDA) Rises 1.4% as Chip Stocks Rally (Nov 30)",
+   "url": "https://heygotrade.com/en/news/nvidia-nvda-stock-news-december-1-2026",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Broadcom Stocks Climb 4.40% as AI Chip Rebound Builds Before December 9 Results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-climb-4-40-180748955.html",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia slips as other AI hardware stocks rally on November's last day",
+   "url": "https://www.techi.com/nvidia-falls-ai-hardware-stocks-rally-november-last-day-midday/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
+   "url": "https://247wallst.com/investing/2026/11/30/nvidia-gets-the-attention-this-stock-could-get-the-orders/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Closing Look: Monday, November 30, 2026",
+   "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "IBM Advances Post-Quantum Protections for Clients",
+   "url": "https://newsroom.ibm.com/blog-ibm-advances-post-quantum-protections-for-clients",
+   "area": "big-tech"
+  },
+  {
+   "headline": "European Stocks Up for 4th Session",
+   "url": "https://tradingeconomics.com/euro-area/stock-market/news/605901",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "European Stocks Poised to Open Higher",
+   "url": "https://tradingeconomics.com/euro-area/stock-market",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "European Stocks Inch Higher",
+   "url": "https://tradingeconomics.com/euro-area/stock-market/news/605624",
+   "area": "pharma-europa"
+  }
+ ]
+}
