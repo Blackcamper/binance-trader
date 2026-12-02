@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-02",
+ "written_utc": "2026-12-02T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af nyhederne er ny og væsentlig nok til et køb: NVO-lanceringen i Sweden er lille og har ukendt pris, ASML-nyheden om MATCH Act er en risiko snarere end en købsgrund, og renteudviklingen i US10Y er uden for universet.",
+ "headlines_read": 6,
+ "note": "Agenterne for AI/halvledere og big tech fandt intet.",
+ "headlines": [
+  {
+   "headline": "Wegovy weight-loss pill to launch in Sweden on Christmas Eve, Novo says",
+   "url": "https://www.nordiskpost.com/2026/12/01/wegovy-weight-loss-pill-sweden/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Aktie im Zangengriff der Politik: Washingtons MATCH Act trifft auf Widerstand aus Den Haag und Brüssel",
+   "url": "https://aktiencheck.de/artikel/asml-aktie-match-act-exportkontrollen-china-2026-12-02",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Holding stock: JPMorgan sees 10% MATCH Act revenue risk",
+   "url": "https://ad-hoc-news.de/boerse/news/corporate-news/asml-holding-stock-jpmorgan-sees-10-prozent-match-act-revenue-risk/70577125",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "US 10-Year Treasury Yield Climbs Back to 5%",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965",
+   "area": "makro"
+  },
+  {
+   "headline": "US 10-Year Yield Edges Higher",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605744",
+   "area": "makro"
+  },
+  {
+   "headline": "10-Year Treasury Yield Edges Up to End November",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605548",
+   "area": "makro"
+  }
+ ]
+}
