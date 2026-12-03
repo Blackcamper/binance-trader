@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-03",
+ "written_utc": "2026-12-03T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af de nye nyheder i filen giver en klar, ikke-prissat fordel over QQQ på fem handelsdage: makronyhederne om renteforhøjelse på 9. december er allerede indregnet (ca. 89 % sandsynlighed), Huangs høring er en politisk begivenhed med uklart udfald, og NVO's FDA-godkendelse af 25 mg er reel, men lanceringen først i januar 2027 gør effekten på en uge usikker.",
+ "headlines_read": 10,
+ "note": "Big tech-agenten fandt intet.",
+ "headlines": [
+  {
+   "headline": "Jensen Huang testifies before Senate Banking Committee on US AI chip export controls",
+   "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Marvell to present at 30th Annual UBS Global Technology and AI Conference",
+   "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20261202-30th-annual-ubs-global-technology-and-ai-conference",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Novo's Ozempic pill now FDA-approved in a higher 25 mg dose",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "How AI Is Reshaping the SAP S/4HANA Journey",
+   "url": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "U.S. Treasury Yields Climb Across the Board; 10-Year Tops 5% Again",
+   "url": "https://en.sedaily.com/world/2026/12/02/us-treasury-yields-climb-across-the-board-10-year-tops-5",
+   "area": "makro"
+  },
+  {
+   "headline": "The Job Market Is Heating Up Again, and the Fed Is Set to Hike Next Week",
+   "url": "https://247wallst.com/investing/2026/12/02/the-job-market-is-heating-up-again-and-the-fed-is-set-to-hike-next-week/",
+   "area": "makro"
+  },
+  {
+   "headline": "Treasury Yields Rise as Equities Pare Losses",
+   "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls",
+   "area": "makro"
+  },
+  {
+   "headline": "Treasury Yields Diverge as Traders Await Jobs Data and Fed Decision",
+   "url": "https://www.roic.ai/news/treasury-yields-diverge-as-traders-await-jobs-data-and-fed-decision-12-02-2026",
+   "area": "makro"
+  },
+  {
+   "headline": "U.S. 10-year Treasury yield tops 5% as traders price in Fed hikes",
+   "url": "https://fxtribune.com/news/treasury-yield-fed-hike-bets",
+   "area": "makro"
+  },
+  {
+   "headline": "US Treasury yields rise as stocks recover and jobs data fuels rate hike bets",
+   "url": "https://www.newsminimalist.com/articles/us-treasury-yields-rise-as-stocks-recover-and-jobs-data-fuels-rate-hike-bets-c4e6cd3e",
+   "area": "makro"
+  }
+ ]
+}
