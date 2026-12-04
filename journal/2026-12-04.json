@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-04",
+ "written_utc": "2026-12-04T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af nyhederne i filen giver en ny, konkret kurspåvirkning for universet over fem handelsdage: NVDA-høringen handler om kendt eksportkontrol-kritik, NVO-godkendelsen af en højere dosis er en inkrementel udvidelse af en allerede lanceret oral GLP-1, og makrodataene er ikke aktiespecifikke.",
+ "headlines_read": 11,
+ "note": "Big tech-agenten fandt intet.",
+ "headlines": [
+  {
+   "headline": "Watch: Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee On U.S. Export Controls",
+   "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Senate Banking Committee hearing: Protecting America's AI Advantage, Oversight of U.S. Export Controls (Jensen Huang sole witness)",
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Novo's Ozempic pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "US Job Growth Seen Slowing in November",
+   "url": "https://tradingeconomics.com/united-states/non-farm-payrolls/news/606988",
+   "area": "makro"
+  },
+  {
+   "headline": "US 10-Year Yield Holds Advance",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606890",
+   "area": "makro"
+  },
+  {
+   "headline": "US 10-Year Treasury Yield Edges Lower",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606739",
+   "area": "makro"
+  },
+  {
+   "headline": "US 10-Year Yield Holds Above 5%",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606320",
+   "area": "makro"
+  },
+  {
+   "headline": "Oil Prices Fall for 2nd Session, Still Up for the Week",
+   "url": "https://tradingeconomics.com/commodity/crude-oil/news/607082",
+   "area": "makro"
+  },
+  {
+   "headline": "Crude Oil Prices Extend Losses",
+   "url": "https://tradingeconomics.com/commodity/crude-oil/news/606824",
+   "area": "makro"
+  },
+  {
+   "headline": "US Initial Jobless Claims Fall to 58-Year Low",
+   "url": "https://tradingeconomics.com/united-states/jobless-claims/news/606737",
+   "area": "makro"
+  },
+  {
+   "headline": "US Services Growth Highest in 9 Months",
+   "url": "https://tradingeconomics.com/united-states/non-manufacturing-pmi/news/606766",
+   "area": "makro"
+  }
+ ]
+}
