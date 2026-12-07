@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-07",
+ "written_utc": "2026-12-07T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Nyhederne i filen er enten allerede prissat ind i kursfaldene 4. december (NVDA, AMD, INTC, TSM, DELL), eller de er negative uden et klart købssignal (NVDAs forsinkede 10-Q og svage jobtal), og LLY:s Innovation Day 7. december har et ukendt udfald, så der er ingen klar kant over QQQ efter 0,5% omkostninger.",
+ "headlines_read": 17,
+ "note": "Big tech-agenten fandt intet.",
+ "headlines": [
+  {
+   "headline": "Why Nvidia Stock Just Dropped Again",
+   "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia shares slide 7.5% as quarterly filing delay looks likely",
+   "url": "https://journalarta.com/en/2026/12/05/nvidia-shares-slide-7-5-as-quarterly-filing-delay-looks-likely/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia Stock (NVDA) Falls 0.8% to $150.57 (Dec 3)",
+   "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-4-2026/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "What Explains Thursday's Move In AMD Stock?",
+   "url": "https://www.trefis.com/stock/amd/articles/631465/what-explains-thursday-s-move-in-amd-stock/2026-12-04",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Advanced Micro Devices Inc Stock (AMD) Opened Down by 8.67% on Dec 4: Facts Behind the Movement",
+   "url": "https://www.tradingkey.com/news/market-movers/262335346-market-movers-amd-20261204",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Intel Corp Stock (INTC) Moved Down by 7.96% on Dec 4: What Signal Does It Send?",
+   "url": "https://www.tradingkey.com/news/market-movers/262335421-market-movers-intc-20261204",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Taiwan Semiconductor Manufacturing Co Ltd Stock (TSM) Opened Down by 3.61% on Dec 4: What Signal Does It Send?",
+   "url": "https://www.tradingkey.com/news/market-movers/262335347-market-movers-tsm-20261204",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Dell Technologies Inc Stock (DELL) Moved Down by 4.55% on Dec 4: A Full Analysis",
+   "url": "https://www.tradingkey.com/news/market-movers/262335470-market-movers-dell-20261204",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Novo Nordisk to launch its Wegovy obesity pill in Denmark on December 21",
+   "url": "https://wkzo.com/2026/12/07/novo-nordisk-to-launch-its-wegovy-obesity-pill-in-denmark-on-december-21/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Eli Lilly and Co Stock (LLY) Moved Up by 3.19% on Dec 4: What Investors Need To Know",
+   "url": "https://www.tradingkey.com/news/market-movers/262335556-market-movers-lly-20261204",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Eli Lilly Is Up 29% in 2026. Its December 7 Innovation Day Must Explain a $4.2 Billion Deal Bill",
+   "url": "https://www.tikr.com/blog/eli-lilly-is-up-29-in-2026-its-december-7-innovation-day-must-explain-a-4-2-billion-deal-bill",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Holding NV Stock (ASML) Closed Down by 3.28% on Dec 4: Facts Behind the Movement",
+   "url": "https://www.tradingkey.com/news/market-movers/262335815-market-movers-asml-20261204",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%",
+   "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+   "area": "makro"
+  },
+  {
+   "headline": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs",
+   "area": "makro"
+  },
+  {
+   "headline": "Markets digest the weak U.S. jobs data (Treasury yields, oil and dollar)",
+   "url": "https://www.rttnews.com/3720621/markets-digest-the-weak-u-s-jobs-data.aspx",
+   "area": "makro"
+  },
+  {
+   "headline": "Week Ahead - Dec 7th (Fed decision Dec 9, CPI, earnings)",
+   "url": "https://tradingeconomics.com/articles/12042026175734.htm",
+   "area": "makro"
+  },
+  {
+   "headline": "Newsquawk Weekly Economic Release 7th-11th December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026",
+   "area": "makro"
+  }
+ ]
+}
