@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-08",
+ "written_utc": "2026-12-08T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af nyhederne i filen giver en ny positiv katalysator for en aktie i universet, som ikke allerede er prisfastsat: Nvidia-nyhederne er negative og er allerede faldet 7,8 %, Broadcom og Adobe rapporterer 9. december efter lukning med udfald, der ikke kan forudsiges ud fra filen, og den ventede 25 bp Fed-renteforhøjelse er næsten fuldt prisfastsat.",
+ "headlines_read": 11,
+ "headlines": [
+  {
+   "headline": "Nvidia Delays 10-Q Filing, Withdraws Control Sign-Offs Amid Huang Investigation",
+   "url": "https://tldrdailynews.com/news/business/business/nvidia-delays-10-q-filing-withdraws-control-sign-offs-amid-huang-investigation-h4qqsaabzc",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia Delays Its 10-Q and Says Its Financial Controls Failed Over the Huang Probe",
+   "url": "https://hwbusters.com/news/nvidia-delays-its-10-q-and-says-its-financial-controls-failed-over-the-huang-probe/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia flags Taiwan chip shipments in compliance review",
+   "url": "https://taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Broadcom Earnings Dec 9, 2026: $34.8B Guided, What to Watch",
+   "url": "https://valueaddvc.com/blog/broadcom-earnings-december-9-2026-q4-preview-ai-revenue",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
+   "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Adobe earnings preview: options imply about an 11% move; first FY2027 outlook under new CEO Anil Chakravarthy",
+   "url": "https://www.mitrade.com/insights/news/live-news/article-8-2298221-20261206",
+   "area": "big-tech"
+  },
+  {
+   "headline": "ASML Aktie: Jetten will beim G20 mit Trump reden",
+   "url": "https://www.boerse-express.com/news/articles/asml-aktie-jetten-will-beim-g20-mit-trump-reden-969551",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Aktie: Am Freitag im KI-Sog abgerutscht",
+   "url": "https://www.boerse-express.com/news/articles/asml-aktie-am-freitag-im-ki-sog-abgerutscht-969669",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "url": "https://morningstar.com/news/marketwatch/202612065/us-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom",
+   "area": "makro"
+  },
+  {
+   "headline": "December Fed Meeting: Live Updates and Commentary",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+   "area": "makro"
+  },
+  {
+   "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+   "url": "https://www.bostonglobe.com/2026/12/08/business/federal-reserve-interest-rates/",
+   "area": "makro"
+  }
+ ]
+}
