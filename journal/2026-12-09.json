@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-09",
+ "written_utc": "2026-12-09T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen køb: den eneste reelle nyhed, Meta's Muse-agent i EU, flyttede aktien op 4% allerede 7. december og er dermed delvist prisat ind, mens resten er rutine, forhåndsomtaler eller makro-risiko op til Fed og CPI.",
+ "headlines_read": 14,
+ "note": "AI/halvleder-agenten fandt intet.",
+ "headlines": [
+  {
+   "headline": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here's Why",
+   "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "International Business Machines Corp Stock (IBM) Moved Up by 3.68% on Dec 8: A Full Analysis",
+   "url": "https://www.tradingkey.com/news/market-movers/262340034-market-movers-ibm-20261208",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Adobe (ADBE) needs about $777 million of new ARR in its fourth quarter to meet its own 10.2% target",
+   "url": "https://trendandticker.com/news/markets/software/2026-12-09/adobe-adbe-q4-preview-777-million-arr-target",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Palantir Stock (PLTR) Rises 3.9% as Software Stocks Rebound (Dec 8)",
+   "url": "https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-9-2026/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Coinbase Global (COIN) bounces 7.92% off its one-year low, but $136.27 still caps the rebound",
+   "url": "https://www.journalarta.com/en/2026/12/08/coinbase-global-coin-bounces-7-92-off-its-one-year-low-but-136-27-still-caps-the-rebound/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Lilly to showcase depth and breadth of clinical-stage pipeline at Innovation Day 2026",
+   "url": "https://finviz.com/news/430512/lilly-to-showcase-depth-and-breadth-of-clinical-stage-pipeline-at-innovation-day-2026",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Novo's weight-loss pill to become available in Denmark on 21 December",
+   "url": "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML reports transactions under its current share buyback program",
+   "url": "https://finviz.com/news/430586/asml-reports-transactions-under-its-current-share-buyback-program",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Fed Set to Raise Rates December 9 as Next Move Stays Unclear",
+   "url": "https://journalarta.com/en/2026/12/07/fed-set-to-raise-rates-december-9-next-move-unclear/",
+   "area": "makro"
+  },
+  {
+   "headline": "Treasury Yields Steady Ahead of Fed Rate Decision",
+   "url": "https://journalarta.com/en/2026/12/02/treasury-yields-rise-as-markets-price-december-interest-rate-hikes/",
+   "area": "makro"
+  },
+  {
+   "headline": "Fed Rate Hike and Inflation Data Put AI Stocks to the Test",
+   "url": "https://journalarta.com/en/2026/12/08/fed-rate-hike-inflation-data-ai-stocks-test/",
+   "area": "makro"
+  },
+  {
+   "headline": "Setback for USD ahead of FOMC meeting & US CPI report",
+   "url": "https://mufgresearch.com/fx/fx-daily-snapshot-07-december-2026/",
+   "area": "makro"
+  },
+  {
+   "headline": "Market Outlook - December 7, 2026",
+   "url": "https://www.mql5.com/en/blogs/post/783368",
+   "area": "makro"
+  }
+ ]
+}
