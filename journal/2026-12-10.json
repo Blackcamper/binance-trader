@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-10",
+ "written_utc": "2026-12-10T13:22Z",
+ "picks": [
+  {
+   "ticker": "AVGO",
+   "confidence": 3,
+   "horizon_days": 5,
+   "reason": "Broadcom slog forventningerne med en Q4-omsætning på 35,4 mia. USD (AI-halvledere op 245 % til 22,3 mia. USD) og en Q1-guidance på ca. 38,7 mia. USD mod ca. 37 mia. i konsensus, og hævede AI-omsætningsprognosen for regnskabsåret 2027 fra 115 til 125 mia. USD; aktien steg dog kun ca. 1 % præmarkedet, så en del af nyheden kan allerede være priset ind, og risikoen er leverandørfinansiering og mulige forsinkelser hos de store AI-kunder.",
+   "sources": [
+    "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64023583/broadcom-ceo-expects-ai-customers-to-outgrow-its-financial-crutches"
+   ]
+  }
+ ],
+ "no_pick_reason": "",
+ "headlines_read": 14,
+ "note": "Pharma/Europa-agenten fandt intet.",
+ "headlines": [
+  {
+   "headline": "Broadcom Q4 fiscal 2026: revenue up 97% to $35.4B, AI semiconductor revenue up 245% to $22.3B, Q1 guide $38.7B",
+   "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Broadcom raises fiscal 2027 AI revenue forecast to $125B; Hock Tan discusses vendor financing for early AI customers",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023583/broadcom-ceo-expects-ai-customers-to-outgrow-its-financial-crutches",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "TSMC files November 2026 revenue: NT$561.91B, down 4.3% from October and up 63.5% from November 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Adobe Reports $1.87 Billion Fiscal Fourth-Quarter Profit and Forecasts Full-Year Earnings of $28 to $28.20 per Share",
+   "url": "https://wisevoter.com/world/us/2026/12/09/adobe-fiscal-fourth-quarter-profit-2026",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Coinbase shares jump 11.2%, on pace for biggest gain since Sep 18, 2026",
+   "url": "https://unusualwhales.com/news/coinbase-stock-jumps-biggest-gain-since-september-2026-12-09",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Tesla Slides 2.6% as SpaceX Merger Talks End, Erasing the Deal Premium",
+   "url": "https://journalarta.com/en/2026/12/10/tesla-slides-2-6-as-spacex-merger-talks-end-erasing-the-deal-premium/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?",
+   "url": "https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Oracle Stock Has Lost About Half Its Value in 2026. History Says What It Usually Does After Its December Earnings Report.",
+   "url": "https://www.fool.com/investing/2026/12/10/oracle-stock-has-lost-about-half-its-value-in-2026-history-says-what-it-usually-does-after-its-december-earnings-report/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Microsoft (MSFT) Stock Slides 3.98%: Down 14.1% in a Month",
+   "url": "https://journalarta.com/en/2026/12/10/microsoft-msft-stock-slides-3-98-down-14/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
+   "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Palantir (PLTR) Stock Latest: Climbs 2.16% on Wednesday, Up 11.6% in a Month",
+   "url": "https://journalarta.com/en/2026/12/10/palantir-pltr-stock-latest-climbs-2-16-on/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Fed raises rates 25 bps to 4.00%-4.25%, signals two more hikes in 2027 (Warsh's first December meeting)",
+   "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+   "area": "makro"
+  },
+  {
+   "headline": "Live coverage: Fed raises rates by 25 basis points for the second time this year, vote unanimous",
+   "url": "https://ca.finance.yahoo.com/news/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+   "area": "makro"
+  },
+  {
+   "headline": "December Fed meeting 2026: updates and commentary (Fed hikes, dot plot, Warsh press conference)",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+   "area": "makro"
+  }
+ ]
+}
