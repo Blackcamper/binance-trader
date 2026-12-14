@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-14",
+ "written_utc": "2026-12-14T13:22Z",
+ "picks": [
+  {
+   "ticker": "AVGO",
+   "confidence": 3,
+   "horizon_days": 5,
+   "reason": "Broadcom hævede FY2027-prognosen for AI-omsætningen fra 115 til 125 mia. USD og guidede første kvartal til 38,7 mia. USD mod forventede 37,21 mia., men filen indeholder ingen oplysning om aktiens reaktion, så det kan være delvist prissat.",
+   "sources": [
+    "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/",
+    "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+    "https://jamaica-gleaner.com/article/business/20261211/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand"
+   ]
+  }
+ ],
+ "no_pick_reason": "",
+ "headlines_read": 14,
+ "note": "Makro-agenten returnerede ugyldigt svar og tælles som tom. Samme Broadcom-regnskab som 10. og 11. dec.",
+ "headlines": [
+  {
+   "headline": "Nvidia 10-Q reveals grand jury subpoena, possible export fines and 8 shareholder lawsuits",
+   "url": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Nvidia's delayed filing shows Huang forfeited $189M, will make $1 annually",
+   "url": "https://www.newstribune.com/news/2026/dec/10/nvidias-delayed-filing-shows-huang-forfeited-189m/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Broadcom Lifts FY2027 AI Revenue Outlook to $125B, Eyes 5+ XPUs for Four Customers in FY2028",
+   "url": "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Business as usual at Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+   "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+   "url": "https://jamaica-gleaner.com/article/business/20261211/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Micron Technology (MU) Set to Post Quarterly Earnings on Thursday",
+   "url": "https://www.defenseworld.net/2026/12/11/micron-technology-mu-set-to-post-quarterly-earnings-on-thursday.html",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "TSMC Stock (TSM) Rises 1.1% as Chip Stocks Rally (Dec 9)",
+   "url": "https://www.heygotrade.com/en/news/tsmc-tsm-stock-news-december-10-2026/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Costco tariff refunds hit $489M as retailer cuts Kirkland Signature prices",
+   "url": "https://foodnavigator.com/Article/2026/12/11/costco-cuts-kirkland-prices-with-489m-in-tariff-refunds",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Meta Platforms Inc Stock (META) Moved Up by 3.40% on Dec 11: Facts Behind the Movement",
+   "url": "https://www.tradingkey.com/news/market-movers/262346046-market-movers-meta-20261211",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Adobe shares fall after recurring revenue misses guidance and 2027 outlook disappoints",
+   "url": "https://journalarta.com/en/2026/12/11/adobe-shares-fall-after-recurring-revenue-misses-guidance-and-2027-outlook-disappoints/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Tesla Stock Is Down 18% in a Week, and Cybercab Couldn't Stop the Slide",
+   "url": "https://247wallst.com/investing/2026/12/11/tesla-stock-is-down-18-in-a-week-and-cybercab-couldnt-stop-the-slide/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
+   "url": "https://finviz.com/news/432839/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "SAP Aktie DAX Verlierer am Mittag: Die Adobe-Sorge frisst sich fest",
+   "url": "https://aktiencheck.de/artikel/sap-aktie-dax-verlierer-am-mittag-2026-12-11",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Aktie macht aus minus 3 Prozent ein Plus von 2,5 Prozent",
+   "url": "https://aktiencheck.de/artikel/asml-aktie-eurostoxx50-gewinner-des-tages-2026-12-11",
+   "area": "pharma-europa"
+  }
+ ]
+}
