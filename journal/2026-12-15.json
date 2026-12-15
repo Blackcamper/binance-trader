@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-15",
+ "written_utc": "2026-12-15T13:22Z",
+ "picks": [
+  {
+   "ticker": "ORCL",
+   "confidence": 2,
+   "horizon_days": 5,
+   "reason": "Oracle slog forventningerne på omsætning, outlook og justeret EPS i regnskabet for fiskalt Q2 2027, og aktien er faldet cirka 21,6 % den seneste måned, så nyheden kan være delvist indprist i dagens kurs.",
+   "sources": [
+    "https://www.ariva.de/news/aktien-im-fokus-2-gute-oracle-zahlen-stuetzen-sap-nur-12241843",
+    "https://stockstory.org/us/stocks/nyse/orcl/news/earnings/oracle-reports-earnings-tomorrow-what-to-expect"
+   ]
+  }
+ ],
+ "no_pick_reason": "",
+ "headlines_read": 11,
+ "headlines": [
+  {
+   "headline": "Large cap stocks to follow today (MarketBeat auto-alert, Dec 13, 2026): NVDA, MU, AVGO trading data",
+   "url": "https://www.marketbeat.com/instant-alerts/list-large-cap-stocks-to-follow-today-december-13th-2026-12-13/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Best technology stocks to follow now (MarketBeat auto-alert, Dec 13, 2026): NVDA, MU, AVGO trading data",
+   "url": "https://www.marketbeat.com/instant-alerts/list-best-technology-stocks-to-follow-now-december-13th-2026-12-13/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Oracle reports earnings tomorrow: What to expect",
+   "url": "https://stockstory.org/us/stocks/nyse/orcl/news/earnings/oracle-reports-earnings-tomorrow-what-to-expect",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+   "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Eli Lilly May Have a New Blockbuster Drug. Should You Invest?",
+   "url": "https://www.fool.com/investing/2026/12/13/eli-lilly-may-have-new-blockbuster-drug-should-you-invest-retatrutide/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
+   "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML reports transactions under its current share buyback program",
+   "url": "https://globenewswire.com/news-release/2026/12/14/3420679/0/en/asml-reports-transactions-under-its-current-share-buyback-program.html",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "AKTIEN IM FOKUS 2: Gute Oracle-Zahlen stützen SAP nur geringfügig - 15.12.26",
+   "url": "https://www.ariva.de/news/aktien-im-fokus-2-gute-oracle-zahlen-stuetzen-sap-nur-12241843",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ECB set to close tumultuous year with third rate hike",
+   "url": "https://www.malaymail.com/news/money/2026/12/14/ecb-set-to-close-tumultuous-year-with-third-rate-hike/247044",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "The Fed Just Raised Rates. 5 Economic Reports This Week Could Shake Wall Street",
+   "url": "https://247wallst.com/investing/2026/12/13/the-fed-just-raised-rates-5-economic-reports-this-week-could-shake-wall-street/",
+   "area": "makro"
+  },
+  {
+   "headline": "November PPI lands Tuesday as Polymarket prices a January Fed hike at 77%",
+   "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13",
+   "area": "makro"
+  }
+ ]
+}
