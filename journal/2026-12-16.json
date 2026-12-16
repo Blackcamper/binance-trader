@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-16",
+ "written_utc": "2026-12-16T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Nyhedsbilledet er allerede delvist priset ind i kursbevægelserne 14.-15. december (fx Broadcoms prognoseforhøjelse og AMD/ARM-stigningerne), Oracles regnskab er blandet med en RPO-miss under konsensus, og Micron-regnskabet 17. december er en binær begivenhed uden klar fordel i en 5-dages periode.",
+ "headlines_read": 23,
+ "headlines": [
+  {
+   "headline": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Broadcom raises its AI chip forecast to US$125 billion",
+   "url": "https://news.sulat.com/2026/12/14/broadcom-custom-ai-chips/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Micron Technology Inc Stock (MU) Opened Up by 3.44% on Dec 15: Facts Behind the Movement",
+   "url": "https://www.tradingkey.com/news/market-movers/262349815-market-movers-mu-20261215",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Marvell Technology Inc Stock (MRVL) Moved Up by 4.90% on Dec 14: Drivers Behind the Movement",
+   "url": "https://www.tradingkey.com/news/market-movers/262348206-market-movers-mrvl-20261214",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Advanced Micro Devices Inc Stock (AMD) Moved Up by 3.75% on Dec 15: What Signal Does It Send?",
+   "url": "https://www.tradingkey.com/news/market-movers/262350045-market-movers-amd-20261215",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Qualcomm Inc Stock (QCOM) Moved Down by 3.80% on Dec 14: What Investors Need To Know",
+   "url": "https://www.tradingkey.com/news/market-movers/262348263-market-movers-qcom-20261214",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Arm Holdings PLC Stock (ARM) Opened Up by 5.72% on Dec 15: What Investors Need To Know",
+   "url": "https://www.tradingkey.com/news/market-movers/262349811-market-movers-arm-20261215",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "TSMC Gets the Nod Over ASML for 2027 on 14.5x Forward Earnings",
+   "url": "https://journalarta.com/en/2026/12/15/tsmc-vs-asml-2027-stock-pick/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Oracle Q2 FY2027 beats revenue and EPS; cloud revenue up 80%, backlog falls to $638B",
+   "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Oracle Q2 results: revenue up 38% to $22.1B, cloud infrastructure up 146%, backlog down to $638B",
+   "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Oracle faces a brutal year as shares tumble 49%; Dan Ives sounds the alarm",
+   "url": "https://247wallst.com/investing/2026/12/14/oracle-faces-a-brutal-year-as-shares-tumble-49-dan-ives-sounds-the-alarm/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Netflix stock falls about 4.7% toward its 52-week low",
+   "url": "https://unusualwhales.com/news/netflix-stock-down-nears-52-week-low-2026-12-14",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Wall Street rises as megacaps and chip stocks recoup losses; Tesla up 4.5%",
+   "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Novo Nordisk A/S - share repurchase programme",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15348489/novo-nordisk-as?publisherId=90446",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML reports transactions under its current share buyback program",
+   "url": "https://finviz.com/news/433126/asml-reports-transactions-under-its-current-share-buyback-program",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "November producer prices fell 0.1%, a smaller drop than the 0.2% forecast",
+   "url": "https://unusualwhales.com/news/november-ppi-falls-less-than-forecast-2026-12-15",
+   "area": "makro"
+  },
+  {
+   "headline": "US producer inflation eases from 6.3% to 5.7% in November as energy prices drop",
+   "url": "https://stockanalysis.com/news/ppi-inflation-november-2026/",
+   "area": "makro"
+  },
+  {
+   "headline": "Treasury yields steady as traders brace for wholesale inflation data",
+   "url": "https://www.wol.com/2026/12/15/treasury-yields-steady-as-traders-brace-for-wholesale-inflation-data/",
+   "area": "makro"
+  },
+  {
+   "headline": "US Dollar Index near 106: Analyst says the rally is becoming increasingly stretched",
+   "url": "https://www.fxstreet.com/analysis/us-dollar-index-near-106-analyst-says-the-rally-is-becoming-increasingly-stretched-202612151111",
+   "area": "makro"
+  },
+  {
+   "headline": "US Dollar Index Holds Above 106.00 as Fed Hike Bets Rise to 54.6%",
+   "url": "https://finscans.com/news/2026/12/16/us-dollar-index-holds-above-10600-as-fed-hike-bets-rise-to",
+   "area": "makro"
+  },
+  {
+   "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks",
+   "area": "makro"
+  },
+  {
+   "headline": "Oil rebounds slightly from four-month lows as U.S. stockpiles unexpectedly fall",
+   "url": "https://political.org/2026/12/16/oil-rebounds-slightly-from-four-month-lows-as-u-s-stockpiles-unexpectedly-fall/",
+   "area": "makro"
+  },
+  {
+   "headline": "Key events this busy week: PPI, retail sales, PMIs, Oracle and central banks galore",
+   "url": "https://ifttt.itbehere.com/2026/12/14/key-events-this-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore/",
+   "area": "makro"
+  }
+ ]
+}
