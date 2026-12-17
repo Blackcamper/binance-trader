@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-17",
+ "written_utc": "2026-12-17T13:22Z",
+ "picks": [
+  {
+   "ticker": "ORCL",
+   "confidence": 2,
+   "horizon_days": 5,
+   "reason": "Oracle steg ca. 10 % efter stærkt regnskab og en AI-partnerskabsaftale til 8,6 mia. USD, og aktien var under pres den seneste måned, så post-earnings drift kan give en lille fordel over QQQ, men gevinsten kan allerede være delvist prisfastsat.",
+   "sources": [
+    "https://stockmarketwatch.com/digest/2026-12-15",
+    "https://www.trefis.com/stock/spy/articles/634839/sp-500-movers-winners-skyd-ddog-pcg-losers-ttwo-bmy-expe/2026-12-15"
+   ]
+  }
+ ],
+ "no_pick_reason": "",
+ "headlines_read": 18,
+ "note": "Samme Oracle-regnskab som 15. dec.",
+ "headlines": [
+  {
+   "headline": "Nvidia halts China shipments of AI chips allowed under US export rules",
+   "url": "https://americanbazaaronline.com/2026/12/15/nvidia-halts-china-ai-chip-shipments-us-export-controls-494633/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "TSMC Gets the Nod Over ASML for 2027 on 14.5x Forward Earnings",
+   "url": "https://journalarta.com/en/2026/12/15/tsmc-vs-asml-2027-stock-pick/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Micron Earnings Due Dec. 17 as Revenue Expected to Jump 353%",
+   "url": "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-margin-guidance/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Why Did Intel Stock Fall On Monday?",
+   "url": "https://www.trefis.com/stock/intc/articles/635121/why-did-intel-stock-fall-on-monday/2026-12-15",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Advanced Micro Devices Inc Stock (AMD) Moved Up by 3.75% on Dec 15: What Signal Does It Send?",
+   "url": "https://www.tradingkey.com/news/market-movers/262350045-market-movers-amd-20261215",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Netflix Stock (NFLX) Falls 4.0% as Jefferies Revises View (Dec 14)",
+   "url": "https://www.heygotrade.com/en/news/netflix-nflx-stock-news-december-15-2026/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Alphabet shares little changed at $266.60, near low end of 52-week range",
+   "url": "https://unusualwhales.com/news/alphabet-shares-little-changed-near-52-week-low-2026-12-15",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Alphabet (NASDAQ:GOOG) Stock Falls 1.6% - Time to Sell?",
+   "url": "https://www.dailypolitical.com/2026/12/15/alphabet-nasdaqgoog-stock-falls-1-6-time-to-sell.html",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Nightly Market Digest (Dec 15, 2026): Oracle shares rise about 10% after strong earnings and $8.6 billion AI partnership",
+   "url": "https://stockmarketwatch.com/digest/2026-12-15",
+   "area": "big-tech"
+  },
+  {
+   "headline": "S&P 500 Movers | Winners: SKYD, DDOG, PCG | Losers: TTWO, BMY, EXPE",
+   "url": "https://www.trefis.com/stock/spy/articles/634839/sp-500-movers-winners-skyd-ddog-pcg-losers-ttwo-bmy-expe/2026-12-15",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+   "url": "https://statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
+   "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer",
+   "url": "https://fool.com/investing/2026/12/16/eli-lilly-s-latest-clinical-win-is-surprisingly-good-news-for-pfizer",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
+   "url": "https://www.prnewswire.com/news-releases/european-commission-approves-lillys-foundayo-orforglipron-the-first-non-peptide-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults-302968518.html",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Why ASML Holding Stock Popped Today",
+   "url": "https://fool.com/investing/2026/12/16/why-asml-holding-stock-popped-today",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Shed 30% of Its Value Over Half a Year: These professional Analysts Expect It to Double Quickly",
+   "url": "https://247wallst.com/investing/2026/12/17/asml-shed-30-of-its-value-over-half-a-year-these-professional-analysts-expect-it-to-double-quickly/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Nasdaq-100 fund up 2.0% before the bell; Accenture rises, Lennar slides",
+   "url": "https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17",
+   "area": "makro"
+  },
+  {
+   "headline": "Bank of England holds Bank Rate at 4% in 5-4 vote, defying hike calls",
+   "url": "https://unusualwhales.com/news/bank-of-england-holds-bank-rate-split-vote-2026-12-17",
+   "area": "makro"
+  }
+ ]
+}
