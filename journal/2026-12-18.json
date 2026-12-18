@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-18",
+ "written_utc": "2026-12-18T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen køb i dag, fordi de nyheder, der kunne give en ny kurs, enten allerede er prissat i kursbevægelserne 17. december (Apple efter den rapporterede Micron-aftale, Alphabet, Tesla og Palantir steg på den teknologiske rebound), eller også trækker makrobilledet modsat med stigende renter, en høj chance for renteforhøjelse i januar 2027 og en oliepris på omkring 88 dollar, mens Micron-regnskabet først kommer efter lukning og dets udfald ikke fremgår af materialet.",
+ "headlines_read": 15,
+ "note": "Pharma/Europa-agenten fandt ingen daterede nyheder.",
+ "headlines": [
+  {
+   "headline": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
+   "url": "https://koreatimes.co.kr/video/20261217/wall-street-wobbles-in-mixed-trading-a-day-after-dow-lost-all-of-its-gain-for-2026",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Here's Why Alphabet Shares Moved Higher Today",
+   "url": "https://www.fool.com/investing/2026/12/17/here-s-why-alphabet-shares-moved-higher-today/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Tesla Inc Stock (TSLA) Moved Up by 4.19% on Dec 17: What Investors Need To Know",
+   "url": "https://www.tradingkey.com/news/market-movers/262353105-market-movers-tsla-20261217",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Tesla Stock (TSLA) Rises 3.4% as Tech Stocks Rebound (Dec 17)",
+   "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-18-2026/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars",
+   "url": "https://247wallst.com/investing/2026/12/17/ford-gm-and-tesla-stock-could-get-a-16-year-shield-from-chinese-cars/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Salesforce Stock Is Down 57% and Just Got a Sell Rating",
+   "url": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Palantir Technologies Inc Stock (PLTR) Moved Up by 4.01% on Dec 17: A Full Analysis",
+   "url": "https://www.tradingkey.com/news/market-movers/262353107-market-movers-pltr-20261217",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Market Quick Take: chipmakers lead Wall Street rebound while oil climbs again (17 December 2026)",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026",
+   "area": "makro"
+  },
+  {
+   "headline": "Earnings Today, 12/17/26: Micron, Nike, General Mills and more report earnings",
+   "url": "https://www.tipranks.com/news/earnings-today-12-17-26-micron-nike-general-mills-and-more-report-earnings",
+   "area": "makro"
+  },
+  {
+   "headline": "Treasury yields rise for second consecutive day as stock prices recover and oil prices rise",
+   "url": "https://whistlebuzz.com/world/2026/12/17/u-s-treasury-yields-rise-for-second-consecutive-day-as-stock-prices-recover-and-oil-prices-rise/",
+   "area": "makro"
+  },
+  {
+   "headline": "Treasury yields rise as stocks recover and oil climbs",
+   "url": "https://www.wol.com/2026/12/17/treasury-yields-rise-as-stocks-recover-and-oil-climbs/",
+   "area": "makro"
+  },
+  {
+   "headline": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+   "url": "https://fool.com/investing/2026/12/17/the-fed-latest-december-inflation-update-is-a-double-edged-sword-for-the-stock-market",
+   "area": "makro"
+  },
+  {
+   "headline": "Quadruple Witching Dates 2026: The Next One Is Friday, December 18",
+   "url": "https://www.stocktitan.net/articles/quadruple-witching-explained",
+   "area": "makro"
+  },
+  {
+   "headline": "Daily Macro Danger Check, Thursday, December 17, 2026",
+   "url": "https://los1976.substack.com/p/daily-macro-danger-check-thursday-0b6",
+   "area": "makro"
+  }
+ ]
+}
