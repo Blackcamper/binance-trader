@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-21",
+ "written_utc": "2026-12-21T13:22Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af nyhederne giver en ny case for de tilladte aktier, der ikke allerede er prissat: Micron faldt 7-8 % efter hours trods rekordkvartal, fordi bruttomarginen blev guidet flad, Nvidia steg 12 % på en spekulation om en eksportregel der endnu ikke er vedtaget, Amazon steg uden en virksomhedsspecifik årsag, Novo Nordisk faldt 4 % på konkurrence fra Lilly og nedjusterede estimater, ASML fulgte Micron ned, og makronyhederne om renter, olie og PCE den 23. december har ingen tilladt aktie direkte knyttet til sig.",
+ "headlines_read": 12,
+ "headlines": [
+  {
+   "headline": "Micron's Record Quarter Wasn't Enough",
+   "url": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
+   "url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/",
+   "area": "ai-halvledere"
+  },
+  {
+   "headline": "Amazon Stock (AMZN) Rises 3.7% as Tech Stocks Rally (Dec 17)",
+   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-18-2026/",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Novo Nordisk A/S Stock (NVO) Moved Down by 4.05% on Dec 18: A Full Analysis",
+   "url": "https://www.tradingkey.com/news/market-movers/262354652-market-movers-nvo-20261218",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "US FDA has approved Glemway (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+   "url": "https://www.newsquawk.com/headlines/additional-european-equity-news---18th-december-2026",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ASML Aktie: Micron-Dämpfer bremst den Chipausrüster",
+   "url": "https://aktiencheck.de/artikel/warum-faellt-asml-aktie-heute-18-dezember-2026",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Treasury yields hold steady as holiday-shortened week begins",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "area": "makro"
+  },
+  {
+   "headline": "Stock market today: Live updates",
+   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "area": "makro"
+  },
+  {
+   "headline": "PCE Inflation and Final Q3 GDP Data Due December 23 Ahead of Fed's January Meeting",
+   "url": "https://wearesavers.com/world/us/2026/12/20/pce-inflation-q3-gdp-december-2026",
+   "area": "makro"
+  },
+  {
+   "headline": "Oil Price 18 Dec 2026: Brent Near $90 After Tanker Attacks",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks",
+   "area": "makro"
+  },
+  {
+   "headline": "Crude Oil Prices on December 18, 2026",
+   "url": "https://meltvalue.com/oil-prices-on/2026-12-18",
+   "area": "makro"
+  },
+  {
+   "headline": "Financial Markets Daily Report 21 December 2026",
+   "url": "https://caixabankresearch.com/en/publications/financial-markets-daily-report/21-december-2026",
+   "area": "makro"
+  }
+ ]
+}
