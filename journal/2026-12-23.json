@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-23",
+ "written_utc": "2026-12-23T13:21Z",
+ "picks": [],
+ "no_pick_reason": "Ingen af nyhederne i filen er ny nok eller ikke allerede prisfastsat til at begrunde et køb i de næste fem handelsdage: big tech-rallyet er allerede sket, XOM-opgraderingen er et kursudsving på cirka 1 %, NVO's aktietilbagekøb er rutine og Glemway-nyheden kommer fra en lavprofil kilde, SAP-vurderingen er én analytikers syn fra en svag kilde, og Boeing-meddelelserne er advokatpåmindelser og ikke virksomhedsnyheder.",
+ "headlines_read": 6,
+ "note": "AI/halvleder- og makro-agenterne fandt ingen daterede nyheder.",
+ "headlines": [
+  {
+   "headline": "US markets close higher as Alphabet, Meta gains offset chip losses",
+   "url": "https://www.newkerala.com/news/a/us-markets-trade-higher-as-alphabet-meta-gain-254.htm",
+   "area": "big-tech"
+  },
+  {
+   "headline": "Novo Nordisk A/S - share repurchase programme",
+   "url": "https://globenewswire.com/news-release/2026/12/23/3426610/0/en/novo-nordisk-a-s-share-repurchase-programme.html",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "Down 21% This Year, Novo Nordisk (NYSE: NVO) Bets On FDA-Cleared Glemway To Reclaim Ground In Obesity Race Against Lilly (NYSE: LLY)",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/23/down-21-this-year-novo-nordisk-nyse-nvo-bets-on-fda-cleared-glemway-to-reclaim-ground-in-obesity-race-against-lilly-nyse-lly/",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "SAP stock on 22.12.: Jefferies sees turnaround in 2027",
+   "url": "https://aktiencheck.de/en/artikel/sap-aktie-prognose-2027-22-12-2026",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "ExxonMobil (NYSE:XOM) Shares Up 1% After Analyst Upgrade",
+   "url": "https://www.defenseworld.net/2026/12/22/exxonmobil-nysexom-shares-up-1-after-analyst-upgrade.html",
+   "area": "pharma-europa"
+  },
+  {
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in The Boeing Company of Class Action Lawsuit and Upcoming Deadlines - BA",
+   "url": "https://globenewswire.com/news-release/2026/12/22/3426396/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-the-boeing-company-of-class-action-lawsuit-and-upcoming-deadlines-ba.html",
+   "area": "pharma-europa"
+  }
+ ]
+}
