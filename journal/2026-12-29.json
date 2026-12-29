@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-29",
+ "written_utc": "2026-12-29T13:21Z",
+ "picks": [],
+ "no_pick_reason": "Datasættet indeholder kun to makronyheder om stigende globale obligationsrenter og et svagt pund, og ingen af dem nævner en godkendt aktie; der er derfor intet nyt, konkret aktienyt at handle på, så ingen køb anbefales.",
+ "headlines_read": 2,
+ "note": "Kun makro-agenten fandt daterede nyheder (mellem jul og nytår).",
+ "headlines": [
+  {
+   "headline": "Global Bond Yields Climb Ahead of 2027 Borrowing Test, Yen Weakness Stands Out",
+   "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1",
+   "area": "makro"
+  },
+  {
+   "headline": "GBP/USD Trapped Near a 20-Month Low...",
+   "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1",
+   "area": "makro"
+  }
+ ]
+}
